@@ -1,0 +1,470 @@
+{
+  "name": "TP-Crack-72",
+  "version": "1.2.0",
+  "language": "en",
+  "description": "Fixed English prompts for concrete crack morphology, spatial distribution, engineering contexts and visually similar background features.",
+  "level_counts": {
+    "L1": 6,
+    "L2": 24,
+    "L3": 18,
+    "L4": 24
+  },
+  "group_counts": {
+    "positive": 60,
+    "negative": 12
+  },
+  "l4_group_counts": {
+    "positive": 12,
+    "negative": 12
+  },
+  "usage": "Use all entries as individual CLIP text inputs. Normalize retrieval separately by group. Keep the bank fixed during training and evaluation.",
+  "figure_9_label_to_id": {
+    "thin crack": "L2_02",
+    "diagonal crack": "L3_03",
+    "low-contrast": "L2_05",
+    "center region": "L3_06",
+    "branched crack": "L2_13",
+    "connected crack": "L2_12",
+    "irregular crack": "L2_08",
+    "vertical crack": "L3_01",
+    "linear region": "L2_19",
+    "rough texture": "L4_22",
+    "stain": "L4_16",
+    "shadow": "L4_18",
+    "surface joint": "L4_14"
+  },
+  "prototypes": [
+    {
+      "id": "L1_01",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of a crack in concrete."
+    },
+    {
+      "id": "L1_02",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of a surface crack in concrete."
+    },
+    {
+      "id": "L1_03",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of a fracture in exposed concrete."
+    },
+    {
+      "id": "L1_04",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of a fissure in a concrete surface."
+    },
+    {
+      "id": "L1_05",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of a split in hardened concrete."
+    },
+    {
+      "id": "L1_06",
+      "level": "L1",
+      "group": "positive",
+      "text": "a photo of visible cracking across a concrete surface."
+    },
+    {
+      "id": "L2_01",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a hairline crack barely visible on concrete."
+    },
+    {
+      "id": "L2_02",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a thin crack tracing a fine dark line on concrete."
+    },
+    {
+      "id": "L2_03",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a wide crack with a visible gap between its edges in concrete."
+    },
+    {
+      "id": "L2_04",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a dark crack on light gray concrete."
+    },
+    {
+      "id": "L2_05",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a low-contrast crack blending into the gray concrete surface."
+    },
+    {
+      "id": "L2_06",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a high-contrast crack standing out against pale concrete."
+    },
+    {
+      "id": "L2_07",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a narrow concrete crack with closely spaced edges."
+    },
+    {
+      "id": "L2_08",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of an irregular crack with uneven edges on concrete."
+    },
+    {
+      "id": "L2_09",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a continuous crack with an unbroken path across concrete."
+    },
+    {
+      "id": "L2_10",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a discontinuous crack with short gaps along its path."
+    },
+    {
+      "id": "L2_11",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a row of short, aligned crack segments on concrete."
+    },
+    {
+      "id": "L2_12",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a connected crack path linking several segments on concrete."
+    },
+    {
+      "id": "L2_13",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a branched crack with fine offshoots from a main fracture."
+    },
+    {
+      "id": "L2_14",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a concrete crack splitting into two arms at a Y-shaped fork."
+    },
+    {
+      "id": "L2_15",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of two cracks crossing at a single point on concrete."
+    },
+    {
+      "id": "L2_16",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a network of cracks enclosing small patches of concrete."
+    },
+    {
+      "id": "L2_17",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a jagged crack with sharp turns along its path in concrete."
+    },
+    {
+      "id": "L2_18",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a curved crack following a smooth arc across concrete."
+    },
+    {
+      "id": "L2_19",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a straight crack forming a narrow linear region on concrete."
+    },
+    {
+      "id": "L2_20",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a wavy crack bending repeatedly from side to side on concrete."
+    },
+    {
+      "id": "L2_21",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a concrete crack that widens and narrows along its path."
+    },
+    {
+      "id": "L2_22",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a tapered concrete crack narrowing to a fine tip."
+    },
+    {
+      "id": "L2_23",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a short crack with both ends visible in a patch of concrete."
+    },
+    {
+      "id": "L2_24",
+      "level": "L2",
+      "group": "positive",
+      "text": "a photo of a long crack spanning most of the visible concrete surface."
+    },
+    {
+      "id": "L3_01",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a vertical crack running from top to bottom on concrete."
+    },
+    {
+      "id": "L3_02",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a horizontal crack running across the concrete surface."
+    },
+    {
+      "id": "L3_03",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a diagonal crack crossing the concrete surface at an angle."
+    },
+    {
+      "id": "L3_04",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack running from the lower right to the upper left."
+    },
+    {
+      "id": "L3_05",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack running from the lower left to the upper right."
+    },
+    {
+      "id": "L3_06",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a crack passing through the center region of the image."
+    },
+    {
+      "id": "L3_07",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack confined to the left side of the image."
+    },
+    {
+      "id": "L3_08",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack confined to the right side of the image."
+    },
+    {
+      "id": "L3_09",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack close to the top edge of the image."
+    },
+    {
+      "id": "L3_10",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack close to the bottom edge of the image."
+    },
+    {
+      "id": "L3_11",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a concrete crack connecting opposite edges of the image."
+    },
+    {
+      "id": "L3_12",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of several concrete cracks running parallel to one another."
+    },
+    {
+      "id": "L3_13",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of cracks radiating from a common point on concrete."
+    },
+    {
+      "id": "L3_14",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of short crack segments scattered across a concrete surface."
+    },
+    {
+      "id": "L3_15",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of many closely spaced cracks in one area of concrete."
+    },
+    {
+      "id": "L3_16",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a few widely spaced cracks across a concrete surface."
+    },
+    {
+      "id": "L3_17",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of an isolated crack surrounded by intact concrete."
+    },
+    {
+      "id": "L3_18",
+      "level": "L3",
+      "group": "positive",
+      "text": "a photo of a crack extending inward from the edge of a concrete surface."
+    },
+    {
+      "id": "L4_01",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack linking two form tie holes in a concrete wall."
+    },
+    {
+      "id": "L4_02",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack rising from the lower edge of a concrete beam."
+    },
+    {
+      "id": "L4_03",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack running along the corner of a concrete column."
+    },
+    {
+      "id": "L4_04",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack crossing the grooves of a concrete bridge deck."
+    },
+    {
+      "id": "L4_05",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack extending from a joint in a concrete tunnel lining."
+    },
+    {
+      "id": "L4_06",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack cutting across broom marks on concrete pavement."
+    },
+    {
+      "id": "L4_07",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack across a water-stained concrete dam face."
+    },
+    {
+      "id": "L4_08",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack winding between exposed aggregate particles in concrete."
+    },
+    {
+      "id": "L4_09",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack crossing pitted areas of weathered concrete."
+    },
+    {
+      "id": "L4_10",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a thin crack cutting through coarse concrete texture."
+    },
+    {
+      "id": "L4_11",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack visible against a smooth, troweled concrete finish."
+    },
+    {
+      "id": "L4_12",
+      "level": "L4",
+      "group": "positive",
+      "text": "a photo of a crack extending from a saw cut into a concrete slab."
+    },
+    {
+      "id": "L4_13",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a straight expansion joint with parallel edges in concrete."
+    },
+    {
+      "id": "L4_14",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a surface joint separating two pours of concrete."
+    },
+    {
+      "id": "L4_15",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a straight seam between adjacent precast concrete panels."
+    },
+    {
+      "id": "L4_16",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a dark stain with diffuse, uneven edges on concrete."
+    },
+    {
+      "id": "L4_17",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a water stain with a dark rim and a pale center on concrete."
+    },
+    {
+      "id": "L4_18",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a shadow with a soft edge fading across a concrete surface."
+    },
+    {
+      "id": "L4_19",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a narrow cast shadow forming a dark band across concrete."
+    },
+    {
+      "id": "L4_20",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a water streak leaving a long, faded trail on concrete."
+    },
+    {
+      "id": "L4_21",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a shallow scratch leaving a pale line on concrete."
+    },
+    {
+      "id": "L4_22",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of rough texture with scattered dark pits on concrete."
+    },
+    {
+      "id": "L4_23",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of a dark outline around an exposed aggregate particle in concrete."
+    },
+    {
+      "id": "L4_24",
+      "level": "L4",
+      "group": "negative",
+      "text": "a photo of parallel formwork imprints repeated across a concrete wall."
+    }
+  ]
+}

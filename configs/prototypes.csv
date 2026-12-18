@@ -1,0 +1,73 @@
+﻿id,level,group,text
+L1_01,L1,positive,a photo of a crack in concrete.
+L1_02,L1,positive,a photo of a surface crack in concrete.
+L1_03,L1,positive,a photo of a fracture in exposed concrete.
+L1_04,L1,positive,a photo of a fissure in a concrete surface.
+L1_05,L1,positive,a photo of a split in hardened concrete.
+L1_06,L1,positive,a photo of visible cracking across a concrete surface.
+L2_01,L2,positive,a photo of a hairline crack barely visible on concrete.
+L2_02,L2,positive,a photo of a thin crack tracing a fine dark line on concrete.
+L2_03,L2,positive,a photo of a wide crack with a visible gap between its edges in concrete.
+L2_04,L2,positive,a photo of a dark crack on light gray concrete.
+L2_05,L2,positive,a photo of a low-contrast crack blending into the gray concrete surface.
+L2_06,L2,positive,a photo of a high-contrast crack standing out against pale concrete.
+L2_07,L2,positive,a photo of a narrow concrete crack with closely spaced edges.
+L2_08,L2,positive,a photo of an irregular crack with uneven edges on concrete.
+L2_09,L2,positive,a photo of a continuous crack with an unbroken path across concrete.
+L2_10,L2,positive,a photo of a discontinuous crack with short gaps along its path.
+L2_11,L2,positive,"a photo of a row of short, aligned crack segments on concrete."
+L2_12,L2,positive,a photo of a connected crack path linking several segments on concrete.
+L2_13,L2,positive,a photo of a branched crack with fine offshoots from a main fracture.
+L2_14,L2,positive,a photo of a concrete crack splitting into two arms at a Y-shaped fork.
+L2_15,L2,positive,a photo of two cracks crossing at a single point on concrete.
+L2_16,L2,positive,a photo of a network of cracks enclosing small patches of concrete.
+L2_17,L2,positive,a photo of a jagged crack with sharp turns along its path in concrete.
+L2_18,L2,positive,a photo of a curved crack following a smooth arc across concrete.
+L2_19,L2,positive,a photo of a straight crack forming a narrow linear region on concrete.
+L2_20,L2,positive,a photo of a wavy crack bending repeatedly from side to side on concrete.
+L2_21,L2,positive,a photo of a concrete crack that widens and narrows along its path.
+L2_22,L2,positive,a photo of a tapered concrete crack narrowing to a fine tip.
+L2_23,L2,positive,a photo of a short crack with both ends visible in a patch of concrete.
+L2_24,L2,positive,a photo of a long crack spanning most of the visible concrete surface.
+L3_01,L3,positive,a photo of a vertical crack running from top to bottom on concrete.
+L3_02,L3,positive,a photo of a horizontal crack running across the concrete surface.
+L3_03,L3,positive,a photo of a diagonal crack crossing the concrete surface at an angle.
+L3_04,L3,positive,a photo of a concrete crack running from the lower right to the upper left.
+L3_05,L3,positive,a photo of a concrete crack running from the lower left to the upper right.
+L3_06,L3,positive,a photo of a crack passing through the center region of the image.
+L3_07,L3,positive,a photo of a concrete crack confined to the left side of the image.
+L3_08,L3,positive,a photo of a concrete crack confined to the right side of the image.
+L3_09,L3,positive,a photo of a concrete crack close to the top edge of the image.
+L3_10,L3,positive,a photo of a concrete crack close to the bottom edge of the image.
+L3_11,L3,positive,a photo of a concrete crack connecting opposite edges of the image.
+L3_12,L3,positive,a photo of several concrete cracks running parallel to one another.
+L3_13,L3,positive,a photo of cracks radiating from a common point on concrete.
+L3_14,L3,positive,a photo of short crack segments scattered across a concrete surface.
+L3_15,L3,positive,a photo of many closely spaced cracks in one area of concrete.
+L3_16,L3,positive,a photo of a few widely spaced cracks across a concrete surface.
+L3_17,L3,positive,a photo of an isolated crack surrounded by intact concrete.
+L3_18,L3,positive,a photo of a crack extending inward from the edge of a concrete surface.
+L4_01,L4,positive,a photo of a crack linking two form tie holes in a concrete wall.
+L4_02,L4,positive,a photo of a crack rising from the lower edge of a concrete beam.
+L4_03,L4,positive,a photo of a crack running along the corner of a concrete column.
+L4_04,L4,positive,a photo of a crack crossing the grooves of a concrete bridge deck.
+L4_05,L4,positive,a photo of a crack extending from a joint in a concrete tunnel lining.
+L4_06,L4,positive,a photo of a crack cutting across broom marks on concrete pavement.
+L4_07,L4,positive,a photo of a crack across a water-stained concrete dam face.
+L4_08,L4,positive,a photo of a crack winding between exposed aggregate particles in concrete.
+L4_09,L4,positive,a photo of a crack crossing pitted areas of weathered concrete.
+L4_10,L4,positive,a photo of a thin crack cutting through coarse concrete texture.
+L4_11,L4,positive,"a photo of a crack visible against a smooth, troweled concrete finish."
+L4_12,L4,positive,a photo of a crack extending from a saw cut into a concrete slab.
+L4_13,L4,negative,a photo of a straight expansion joint with parallel edges in concrete.
+L4_14,L4,negative,a photo of a surface joint separating two pours of concrete.
+L4_15,L4,negative,a photo of a straight seam between adjacent precast concrete panels.
+L4_16,L4,negative,"a photo of a dark stain with diffuse, uneven edges on concrete."
+L4_17,L4,negative,a photo of a water stain with a dark rim and a pale center on concrete.
+L4_18,L4,negative,a photo of a shadow with a soft edge fading across a concrete surface.
+L4_19,L4,negative,a photo of a narrow cast shadow forming a dark band across concrete.
+L4_20,L4,negative,"a photo of a water streak leaving a long, faded trail on concrete."
+L4_21,L4,negative,a photo of a shallow scratch leaving a pale line on concrete.
+L4_22,L4,negative,a photo of rough texture with scattered dark pits on concrete.
+L4_23,L4,negative,a photo of a dark outline around an exposed aggregate particle in concrete.
+L4_24,L4,negative,a photo of parallel formwork imprints repeated across a concrete wall.

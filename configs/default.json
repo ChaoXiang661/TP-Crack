@@ -1,0 +1,58 @@
+{
+  "model": {
+    "clip_id": "openai/clip-vit-base-patch32",
+    "offline_random": false,
+    "local_files_only": true,
+    "resnet_weights": null,
+    "interaction_dim": 128,
+    "temperature": 0.07,
+    "eps": 1e-06,
+    "priors": "dual",
+    "positive_levels": [
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+    ],
+    "prototype_mode": "text",
+    "uniform_weights": false,
+    "spi": true,
+    "detach": "always",
+    "learnable_scale": true,
+    "scale_init": 0.1,
+    "zero_init": true,
+    "injection": "input"
+  },
+  "data": {
+    "image_size": 256,
+    "mask_threshold": 0,
+    "workers": 0,
+    "label_fraction": 0.2
+  },
+  "train": {
+    "epochs": 100,
+    "batch_size": 8,
+    "lr": 5e-05,
+    "weight_decay": 0.001,
+    "warmup_epochs": 20,
+    "rampup_epochs": 10,
+    "ema_decay": 0.99,
+    "foreground_confidence": 0.8,
+    "background_confidence": 0.8,
+    "lambda_pl": 1.0,
+    "lambda_con": 1.0,
+    "lambda_pcon": 0.1,
+    "unlabeled_max": 1.0,
+    "aux_warmup": 1.0,
+    "aux_joint": 0.5,
+    "semi_supervised": true,
+    "progressive": true,
+    "seed": 0,
+    "steps_per_epoch": null
+  },
+  "evaluation": {
+    "threshold": 0.5,
+    "boundary_tolerance": 2,
+    "aggregation": "macro_per_image"
+  }
+}
